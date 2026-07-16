@@ -1,0 +1,58 @@
+body{
+    background-color: black;
+    color: white;
+}
+h1{
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+p{
+    text-align: center;
+}
+
+    .nav {
+        text-align: right;
+        text-decoration: none;
+        margin-bottom:500 px;
+        padding: px;
+        
+    }
+
+    .box1{
+        margin-right: 30px;
+        width: 350px;
+        height: 200px;
+        text-align: center;
+        color: white;
+        padding: 4px;
+        border: 1px white solid;
+    }
+
+    .box2{
+        width: 350px;
+        height: 200px;
+        text-align: center;
+        color: white;
+        padding: 4px;
+        border: 1px white solid;
+    }
+
+    .box3{
+        margin-left: 30px;
+        width: 350px;
+        height: 200px;
+        text-align: center;
+        color: white;
+        padding: 4px;
+        border: 1px white solid;
+    }
+.container{
+    display: flex;
+    justify-content: center ;
+    margin: 100px;  
+}
+
+    

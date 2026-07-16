@@ -1,0 +1,62 @@
+body{
+    align-items: center;
+    justify-content: center;
+    background-color: aqua;
+}
+h1{
+    background-color:whitesmoke;
+    padding: 20px;
+    width: 400px;
+    border-radius: 3rem;
+}
+
+p{
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+div{
+    width: 200px;
+    height: 20px;
+    margin: 50px;
+    text-align: center;
+    padding:10px;
+    background-color:white;
+    border: 0.5px solid black;
+    color: white;
+    border-radius: 20px;
+}
+
+
+
+
+.container{
+    background-color: whitesmoke;
+    width: 300px;
+    text-align: center;
+    align-items: center;
+    margin: 100px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.box1{
+    background-color:white;
+    color: black;
+    
+}
+.box1:hover{
+    background-color: aqua;
+    color: black;
+}
+.box2:hover{
+    background-color: aqua;
+    color: black;
+}
+.box3:hover{
+    background-color: aqua;
+    color: black;
+}
+.box4:hover{
+    background-color: aqua;
+    color: black;
+}
